@@ -5,11 +5,13 @@ export async function POST(request: Request) {
     const body = await request.json();
 
     console.log("====== BLOOD BANK REGISTER ======");
-    console.log("NAME:", body.bloodBankName);
-    console.log("EMAIL:", body.email);
-    console.log("PHONE:", body.phone);
-    console.log("DISTRICT:", body.district);
-    console.log("================================");
+console.log("NAME:", body.bloodBankName);
+console.log("EMAIL:", body.email);
+console.log("PHONE:", body.phone);
+console.log("DISTRICT:", body.district);
+console.log("STATE:", body.state);
+console.log("LICENSE:", body.licenseNumber);
+console.log("================================");
 
     return NextResponse.json({
       success: true,

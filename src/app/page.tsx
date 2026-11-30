@@ -23,16 +23,6 @@ export default function Home() {
           Prandan connects users and blood banks through a secure platform for
 blood availability search, donor discovery, and emergency blood requests.
         </p>
-
-        <div className="mt-10 flex flex-wrap justify-center gap-4">
-          <button className="bg-red-700 text-white px-8 py-3 rounded-lg font-semibold hover:bg-red-800">
-            Find Blood
-          </button>
-
-          <button className="border-2 border-red-700 text-red-700 px-8 py-3 rounded-lg font-semibold hover:bg-red-100">
-            Get Started
-          </button>
-        </div>
       </section>
 
       {/* Features */}

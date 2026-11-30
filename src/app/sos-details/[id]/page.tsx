@@ -2,7 +2,11 @@
 
 import { useEffect, useState } from "react";
 import { db } from "../../lib/firebase";
-import { doc, getDoc } from "firebase/firestore";
+import {
+  doc,
+  getDoc,
+  updateDoc,
+} from "firebase/firestore";
 import { useParams, useRouter } from "next/navigation";
 
 export default function SOSDetailsPage() {
@@ -43,6 +47,24 @@ export default function SOSDetailsPage() {
       </div>
     );
   }
+
+  const handleResolve = async () => {
+  try {
+    await updateDoc(
+      doc(db, "sos_requests", sosData.id),
+      {
+        status: "resolved",
+      }
+    );
+
+    alert("SOS marked as resolved.");
+
+    router.push("/active-sos");
+  } catch (error) {
+    console.error(error);
+    alert("Failed to update SOS.");
+  }
+};
 
   if (!sosData) {
     return (
@@ -166,6 +188,13 @@ export default function SOSDetailsPage() {
           >
             📞 Call Now
           </a>
+
+          <button
+  onClick={handleResolve}
+  className="bg-red-600 hover:bg-red-700 text-white px-6 py-3 rounded-xl font-bold"
+>
+  Mark as Resolved
+</button>
 
           <a
             href={`https://wa.me/91${sosData.contactPhone}`}

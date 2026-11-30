@@ -114,7 +114,7 @@ export default function MySOS() {
                       <p className="text-xs font-bold text-gray-400 uppercase">
                         Patient
                       </p>
-                      <p className="font-semibold text-lg">
+                      <p className="font-semibold text-gray-700">
                         {sos.patientName}
                       </p>
                     </div>
@@ -123,7 +123,7 @@ export default function MySOS() {
                       <p className="text-xs font-bold text-gray-400 uppercase">
                         Hospital
                       </p>
-                      <p className="font-semibold text-lg">
+                      <p className="font-semibold text-gray-700">
                         {sos.hospitalName}
                       </p>
                     </div>
@@ -132,7 +132,7 @@ export default function MySOS() {
                       <p className="text-xs font-bold text-gray-400 uppercase">
                         District
                       </p>
-                      <p className="font-semibold text-lg">
+                      <p className="font-semibold text-gray-700">
                         {sos.district}
                       </p>
                     </div>
